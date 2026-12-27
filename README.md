@@ -20,10 +20,10 @@ Outside development, I'm interested in chess, technology, and exploring new idea
 `JavaScript` · `TypeScript` · `Python` · `Rust`
 
 ### Frontend Development
-`React.js` · `HTML5` · `CSS3` · `Tailwind CSS` · `Bootstrap` · `Vite`
+`React.js` · `HTML5` · `CSS3` · `Tailwind CSS` · `Bootstrap` · `GPUI`
 
 ### Backend Development
-`Node.js` · `Express.js` · `NestJS` · `REST APIs`
+`Node.js` · `Express.js` · `NestJS` · `Axum`. `flask`
 
 ### Databases & ORM
 `PostgreSQL` · `MongoDB` · `Drizzle ORM`
